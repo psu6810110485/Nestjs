@@ -1,4 +1,5 @@
 import { Entity, PrimaryGeneratedColumn, Column, CreateDateColumn, UpdateDateColumn } from 'typeorm';
+
 export enum UserRole {
   ADMIN = 'ADMIN',
   USER = 'USER',
